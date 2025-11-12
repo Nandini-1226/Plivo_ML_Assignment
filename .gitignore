@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.onnx
+*.bin
+*.log
+*.pt
+.env
+.venv/
+out/
+*.data
+models/
+
+# Ignore large model artifacts and common binary blobs
+*.onnx.data
+*.onnx.zip
+*.onnx.tar.gz
+*.data
+*.h5
+*.ckpt
+*.tflite
+*.tar
+
+# Optional: editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+

@@ -1,0 +1,9 @@
+Exported: models/distilbert-base-uncased.onnx
+Quantized: models/distilbert-base-uncased.int8.onnx
+WER: 0.5053
+CER: 0.1645
+PunctuationF1: 0.4126
+EmailAcc: 0.0000
+NumberAcc: 0.3000
+NameF1: 0.7667
+p50_ms=6024.83 p95_ms=6859.20 (runs=20)
